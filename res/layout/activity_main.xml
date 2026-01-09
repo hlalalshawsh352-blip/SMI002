@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="36dp"
+    android:paddingBottom="24dp"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    tools:context=".MainActivity">
+
+
+    <!-- العنوان + خروج -->
+    <LinearLayout
+        android:id="@+id/headerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvWelcomeId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="واجهة  المدير"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/btnLogoutId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="خروج"
+            android:textAllCaps="false"
+            android:backgroundTint="#D32F2F"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- الجسم (شبكة مربعات) -->
+    <ScrollView
+        android:id="@+id/bodyId"
+        android:layout_width="match_parent"
+        android:layout_height="550dp"
+        android:fillViewport="true"
+        android:layout_below="@+id/headerId"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- Users -->
+            <Button
+                android:id="@+id/btnUsersId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#019486"
+                android:text="المستخدمين"
+                android:textColor="@color/white" />
+
+            <!-- Suppliers -->
+            <Button
+                android:id="@+id/btnSuppliersId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#019486"
+                android:text="الموردين"
+                android:textColor="@color/white" />
+
+            <!-- Items -->
+            <Button
+                android:id="@+id/btnItemsId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#019486"
+                android:text="الاصناف"
+                android:textColor="@color/white" />
+
+            <!-- Invoices -->
+            <Button
+                android:id="@+id/btnInvoicesId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#019486"
+                android:text="الفواتير"
+                android:textColor="@color/white" />
+
+            <!-- Clients -->
+            <Button
+                android:id="@+id/btnClientsId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#019486"
+                android:text="العملاء"
+                android:textColor="@color/white" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- حقوق الملكية -->
+    <LinearLayout
+        android:id="@+id/footerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/bodyId"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="2025 ©"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:textStyle="bold" />
+        <!--
+                <Button
+                    android:id="@+id/btnUserPanaleId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="واجهة تحكم المستخدم الموظف"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#9C27B0"
+                    android:textColor="#FFFFFF" />
+                -->
+    </LinearLayout>
+
+</RelativeLayout>

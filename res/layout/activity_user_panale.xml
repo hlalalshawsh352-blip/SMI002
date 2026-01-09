@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="36dp"
+    android:paddingBottom="24dp"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    tools:context=".MainActivity">
+
+    <!-- العنوان + خروج -->
+    <LinearLayout
+        android:id="@+id/headerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvWelcomeId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:text="واجهة الموظف"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnLogoutId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#D32F2F"
+            android:text="خروج"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- الجسم (شبكة مربعات) -->
+    <ScrollView
+        android:id="@+id/bodyId"
+        android:layout_width="match_parent"
+        android:layout_height="550dp"
+        android:fillViewport="true"
+        android:layout_below="@+id/headerId"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnItemsId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الاصناف"
+                android:layout_marginRight="8dp"
+                android:backgroundTint="#019486"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btnInvoicesId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الفواتير"
+                android:layout_marginRight="8dp"
+                android:backgroundTint="#019486"
+                android:textColor="@color/white" />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- حقوق الملكية -->
+    <LinearLayout
+        android:id="@+id/footerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/bodyId"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="2025 ©"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</RelativeLayout>
